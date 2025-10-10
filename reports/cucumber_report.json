@@ -1,0 +1,332 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "automating-the-hotel-booking-in-adactin;book-a-hotel",
+        "keyword": "Scenario",
+        "line": 2,
+        "name": "Book a hotel",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 472241800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "Navigate to adactin hotel app",
+            "match": {
+              "location": "file:\\E:\\Testing\\POM\\tests\\stepdef\\adactin.step.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4536857400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "Enter username and password",
+            "match": {
+              "location": "file:\\E:\\Testing\\POM\\tests\\stepdef\\adactin.step.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1639187100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "Click login button",
+            "match": {
+              "location": "file:\\E:\\Testing\\POM\\tests\\stepdef\\adactin.step.js:23"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 2619599,
+              "error_message": "locator.fill: value: expected string, got undefined\n    at LoginPage.Login (E:\\Testing\\POM\\AdactinPages\\LoginPage.js:16:31)\n    at Execution.<anonymous> (E:\\Testing\\POM\\tests\\stepdef\\adactin.step.js:25:27)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "automating-the-hotel-booking-in-adactin;search-a-hotel",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Search a hotel",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 460456999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "Select the location",
+            "match": {
+              "location": "file:\\E:\\Testing\\POM\\tests\\stepdef\\adactin.step.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 348750799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "Select the Hotels",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Select a RoomType",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "Select the Rooms",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "Select Checkin",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "Select Checkout",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "Select Adults",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "Select Children",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "Click the Search Button",
+            "match": {
+              "location": "file:\\E:\\Testing\\POM\\tests\\stepdef\\adactin.step.js:69"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "automating-the-hotel-booking-in-adactin;select-a-hotel",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Select a Hotel",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 467638599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "Booking Confirmation",
+            "match": {
+              "location": "file:\\E:\\Testing\\POM\\tests\\stepdef\\adactin.step.js:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 269994899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "Click for Confirmation",
+            "match": {
+              "location": "file:\\E:\\Testing\\POM\\tests\\stepdef\\adactin.step.js:78"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5007958700,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (E:\\Testing\\POM\\node_modules\\@cucumber\\cucumber\\lib\\time.js:64:20)\n    at listOnTimeout (node:internal/timers:588:17)\n    at process.processTimers (node:internal/timers:523:7)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "automating-the-hotel-booking-in-adactin;book-a-hotel",
+        "keyword": "Scenario",
+        "line": 22,
+        "name": "Book a Hotel",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 448445700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "Enter the FirstName",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "Enter the LastName",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "Enter Address Details",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "Enter Credit Card Number",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "Select the Credit Card Typee",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "Select the Expiry Month and Year",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 29,
+            "name": "Enter the CVV",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 30,
+            "name": "Click the Booking Confirmation",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "automating-the-hotel-booking-in-adactin",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Automating the hotel booking in adactin",
+    "tags": [],
+    "uri": "tests\\features\\adactin.feature"
+  }
+]
